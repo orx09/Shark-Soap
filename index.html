@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark Soap - Jabones Mágicos para Niños</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Partículas de fondo animadas -->
+    <canvas id="particles"></canvas>
+    
+    <!-- Ondas de agua animadas -->
+    <div class="wave wave1"></div>
+    <div class="wave wave2"></div>
+    <div class="wave wave3"></div>
+
+    <!-- Navegación glassmorphism -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-shark">🦈</div>
+                <span class="logo-text">
+                    <span class="logo-shark-text">SHARK</span>
+                    <span class="logo-soap-text">SOAP</span>
+                </span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link"><span>Inicio</span></a></li>
+                <li><a href="#productos" class="nav-link"><span>Productos</span></a></li>
+                <li><a href="#porque" class="nav-link"><span>¿Por qué?</span></a></li>
+                <li><a href="#contacto" class="nav-link"><span>Contacto</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section con efectos 3D -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">✨</span>
+                <span>Jabones con Sorpresas Incluidas</span>
+            </div>
+            
+            <h1 class="hero-title" data-text="SHARK SOAP">
+                <span class="title-line">SHARK</span>
+                <span class="title-line">SOAP</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Transforma la hora del baño en una <span class="highlight">aventura mágica</span>
+                <br>Jabones naturales con juguetes sorpresa que tus hijos amarán
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-label">% Natural</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Variedades</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">+ Familias Felices</span>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="#productos" class="btn btn-primary">
+                    <span>Explorar Productos</span>
+                    <div class="btn-glow"></div>
+                </a>
+                <a href="#contacto" class="btn btn-secondary">
+                    <span>Contactar</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="soap-container">
+                <div class="soap-3d">
+                    <div class="bubble b1"></div>
+                    <div class="bubble b2"></div>
+                    <div class="bubble b3"></div>
+                    <div class="bubble b4"></div>
+                    <div class="bubble b5"></div>
+                    <div class="bubble b6"></div>
+                    <div class="soap-icon">🧼</div>
+                </div>
+                <div class="glow-effect"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee section -->
+    <div class="marquee-section">
+        <div class="marquee">
+            <span>✨ NATURAL</span>
+            <span>🎁 CON SORPRESA</span>
+            <span>💚 ECO-FRIENDLY</span>
+            <span>👶 PARA NIÑOS</span>
+            <span>🌿 INGREDIENTES PUROS</span>
+            <span>✨ NATURAL</span>
+            <span>🎁 CON SORPRESA</span>
+            <span>💚 ECO-FRIENDLY</span>
+            <span>👶 PARA NIÑOS</span>
+            <span>🌿 INGREDIENTES PUROS</span>
+        </div>
+    </div>
+
+    <!-- Productos Section con cards 3D -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nuestros Productos</span>
+                <h2 class="section-title">
+                    Jabones <span class="gradient-text">Mágicos</span>
+                </h2>
+                <p class="section-subtitle">
+                    Cada jabón esconde una sorpresa que hará que tus hijos amen bañarse
+                </p>
+            </div>
+            
+            <div class="productos-grid">
+                <!-- Producto 1 -->
+                <div class="producto-card" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="producto-badge">🎁 SORPRESA</div>
+                    <div class="producto-header">
+                        <div class="producto-icon-wrapper">
+                            <div class="icon-bg"></div>
+                            <span class="producto-icon">🍋</span>
+                        </div>
+                    </div>
+                    <h3 class="producto-nombre">Limón Fresco</h3>
+                    <p class="producto-descripcion">
+                        Aroma refrescante a limón natural. Espuma suave que cuida la piel y un juguete sorpresa que aparece mientras se usa.
+                    </p>
+                    <div class="producto-features">
+                        <span class="feature">✓ Uso diario</span>
+                        <span class="feature">✓ Piel normal</span>
+                        <span class="feature">✓ Aroma natural</span>
+                    </div>
+                    <div class="producto-footer">
+                        <div class="precio-container">
+                            <span class="precio-label">Precio</span>
+                            <span class="producto-precio">$25<span class="currency">MXN</span></span>
+                        </div>
+                        <button class="btn-comprar" onclick="comprar('Limón Fresco', 25)">
+                            <span>Comprar</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="producto-card producto-destacado" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="destacado-label">⭐ MÁS VENDIDO</div>
+                    <div class="producto-badge">🎁 SORPRESA</div>
+                    <div class="producto-header">
+                        <div class="producto-icon-wrapper">
+                            <div class="icon-bg"></div>
+                            <span class="producto-icon">🌼</span>
+                        </div>
+                    </div>
+                    <h3 class="producto-nombre">Manzanilla Suave</h3>
+                    <p class="producto-descripcion">
+                        Extracto natural de manzanilla. Perfecto para bebés y piel sensible. El juguete visible motiva a los pequeños.
+                    </p>
+                    <div class="producto-features">
+                        <span class="feature">✓ Para bebés</span>
+                        <span class="feature">✓ Piel sensible</span>
+                        <span class="feature">✓ Hipoalergénico</span>
+                    </div>
+                    <div class="producto-footer">
+                        <div class="precio-container">
+                            <span class="precio-label">Precio</span>
+                            <span class="producto-precio">$28<span class="currency">MXN</span></span>
+                        </div>
+                        <button class="btn-comprar" onclick="comprar('Manzanilla Suave', 28)">
+                            <span>Comprar</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="producto-card" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="producto-badge">🎁 SORPRESA</div>
+                    <div class="producto-header">
+                        <div class="producto-icon-wrapper">
+                            <div class="icon-bg"></div>
+                            <span class="producto-icon">🥥</span>
+                        </div>
+                    </div>
+                    <h3 class="producto-nombre">Coco Limpio</h3>
+                    <p class="producto-descripcion">
+                        Dulce aroma a coco con humectación ligera. Ideal para baño diario y manos. Juguete interior visible.
+                    </p>
+                    <div class="producto-features">
+                        <span class="feature">✓ Hidratante</span>
+                        <span class="feature">✓ Piel seca</span>
+                        <span class="feature">✓ Aroma dulce</span>
+                    </div>
+                    <div class="producto-footer">
+                        <div class="precio-container">
+                            <span class="precio-label">Precio</span>
+                            <span class="producto-precio">$27<span class="currency">MXN</span></span>
+                        </div>
+                        <button class="btn-comprar" onclick="comprar('Coco Limpio', 27)">
+                            <span>Comprar</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="producto-card" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="producto-badge">🎁 SORPRESA</div>
+                    <div class="producto-header">
+                        <div class="producto-icon-wrapper">
+                            <div class="icon-bg"></div>
+                            <span class="producto-icon">🌾</span>
+                        </div>
+                    </div>
+                    <h3 class="producto-nombre">Avena Dulce</h3>
+                    <p class="producto-descripcion">
+                        Avena molida natural que calma irritaciones. Cuida la piel sensible con suavidad. Juguete visible desde fuera.
+                    </p>
+                    <div class="producto-features">
+                        <span class="feature">✓ Calmante</span>
+                        <span class="feature">✓ Anti-irritación</span>
+                        <span class="feature">✓ Piel sensible</span>
+                    </div>
+                    <div class="producto-footer">
+                        <div class="precio-container">
+                            <span class="precio-label">Precio</span>
+                            <span class="producto-precio">$26<span class="currency">MXN</span></span>
+                        </div>
+                        <button class="btn-comprar" onclick="comprar('Avena Dulce', 26)">
+                            <span>Comprar</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="producto-card" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="producto-badge">🎁 SORPRESA</div>
+                    <div class="producto-header">
+                        <div class="producto-icon-wrapper">
+                            <div class="icon-bg"></div>
+                            <span class="producto-icon">🌿</span>
+                        </div>
+                    </div>
+                    <h3 class="producto-nombre">Hierbabuena Cool</h3>
+                    <p class="producto-descripcion">
+                        Frescura mentolada suave y aromática. Perfecto después de jugar. El juguete interior atrae la atención de inmediato.
+                    </p>
+                    <div class="producto-features">
+                        <span class="feature">✓ Refrescante</span>
+                        <span class="feature">✓ Post-juego</span>
+                        <span class="feature">✓ Energizante</span>
+                    </div>
+                    <div class="producto-footer">
+                        <div class="precio-container">
+                            <span class="precio-label">Precio</span>
+                            <span class="producto-precio">$30<span class="currency">MXN</span></span>
+                        </div>
+                        <button class="btn-comprar" onclick="comprar('Hierbabuena Cool', 30)">
+                            <span>Comprar</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué elegirnos con animaciones -->
+    <section id="porque" class="porque-elegirnos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Ventajas</span>
+                <h2 class="section-title">
+                    ¿Por Qué <span class="gradient-text">Shark Soap?</span>
+                </h2>
+            </div>
+            
+            <div class="razones-grid">
+                <div class="razon-card" data-tilt>
+                    <div class="razon-number">01</div>
+                    <div class="razon-icon-wrapper">
+                        <span class="razon-icon">🌱</span>
+                    </div>
+                    <h3>100% Natural</h3>
+                    <p>Ingredientes naturales seleccionados. Sin químicos agresivos. Cuidado puro para la piel de tus hijos.</p>
+                </div>
+
+                <div class="razon-card" data-tilt>
+                    <div class="razon-number">02</div>
+                    <div class="razon-icon-wrapper">
+                        <span class="razon-icon">🎁</span>
+                    </div>
+                    <h3>Sorpresas Incluidas</h3>
+                    <p>Juguete visible en cada jabón. Convierte el baño en un momento emocionante y divertido para los niños.</p>
+                </div>
+
+                <div class="razon-card" data-tilt>
+                    <div class="razon-number">03</div>
+                    <div class="razon-icon-wrapper">
+                        <span class="razon-icon">👶</span>
+                    </div>
+                    <h3>Para Toda la Familia</h3>
+                    <p>Desde bebés hasta niños activos. Formulaciones específicas para cada tipo de piel y necesidad.</p>
+                </div>
+
+                <div class="razon-card" data-tilt>
+                    <div class="razon-number">04</div>
+                    <div class="razon-icon-wrapper">
+                        <span class="razon-icon">💚</span>
+                    </div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Empaques biodegradables. Procesos sustentables. Cuidamos el planeta para el futuro de tus hijos.</p>
+                </div>
+
+                <div class="razon-card" data-tilt>
+                    <div class="razon-number">05</div>
+                    <div class="razon-icon-wrapper">
+                        <span class="razon-icon">🏆</span>
+                    </div>
+                    <h3>Calidad Premium</h3>
+                    <p>Elaboración artesanal con los más altos estándares. Cada jabón es una obra maestra de calidad.</p>
+                </div>
+
+                <div class="razon-card" data-tilt>
+                    <div class="razon-number">06</div>
+                    <div class="razon-icon-wrapper">
+                        <span class="razon-icon">💰</span>
+                    </div>
+                    <h3>Precios Justos</h3>
+                    <p>Calidad premium accesible. Porque todos merecen productos excelentes sin comprometer el presupuesto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonios</span>
+                <h2 class="section-title">
+                    Familias <span class="gradient-text">Felices</span>
+                </h2>
+            </div>
+            
+            <div class="testimonios-slider">
+                <div class="testimonio-card">
+                    <div class="testimonio-avatar">👩</div>
+                    <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonio-texto">"¡Mis hijos ahora PIDEN bañarse! El juguete fue la mejor idea. Huelen delicioso todo el día."</p>
+                    <p class="testimonio-autor">María García</p>
+                    <p class="testimonio-cargo">Madre</p>
+                </div>
+
+                <div class="testimonio-card testimonio-destacado">
+                    <div class="testimonio-avatar">👩‍🦰</div>
+                    <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonio-texto">"Perfecto para la piel sensible de mi bebé. El de manzanilla es increíblemente suave. ¡Lo recomiendo 100%!"</p>
+                    <p class="testimonio-autor">Laura Martínez</p>
+                    <p class="testimonio-cargo">Madre</p>
+                </div>
+
+                <div class="testimonio-card">
+                    <div class="testimonio-avatar">👨</div>
+                    <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonio-texto">"Excelente calidad y precio. Los aromas naturales duran mucho. Ya compramos toda la colección."</p>
+                    <p class="testimonio-autor">Carlos Rodríguez</p>
+                    <p class="testimonio-cargo">Padre</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contáctanos</span>
+                <h2 class="section-title">
+                    Hablemos <span class="gradient-text">Hoy</span>
+                </h2>
+            </div>
+            
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-card" data-tilt>
+                        <div class="info-icon">📱</div>
+                        <h4>WhatsApp</h4>
+                        <p>+52 712 432 1710</p>
+                        <a href="https://wa.me/527124321710" class="info-link">Chatear Ahora →</a>
+                    </div>
+                    
+                    <div class="info-card" data-tilt>
+                        <div class="info-icon">📧</div>
+                        <h4>Email</h4>
+                        <p>sharksoap@gmail.com</p>
+                        <a href="mailto:hola@sharksoap.com" class="info-link">Enviar Email →</a>
+                    </div>
+                    
+                    <div class="info-card" data-tilt>
+                        <div class="info-icon">📍</div>
+                        <h4>Ubicación</h4>
+                        <p>Atlacomulco, México</p>
+                        <a href="https://maps.app.goo.gl/YzKiwopaTEzHTevj9" target="_blank" class="info-link">Ver Mapa →</a>
+                    </div>
+
+                    <div class="social-media">
+                        <a href="#" class="social-btn">
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-btn">
+                            <span>Instagram</span>
+                        </a>
+                        <a href="#" class="social-btn">
+                            <span>TikTok</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contacto-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Tu nombre completo" required>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Tu email" required>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Tu teléfono">
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                        <span class="form-line"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Enviar Mensaje</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-waves">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-shark-footer">🦈</span>
+                        <span class="logo-text-footer">SHARK SOAP</span>
+                    </div>
+                    <p>Transformando el baño en magia desde 2025</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#productos">Productos</a>
+                    <a href="#porque">¿Por qué?</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Términos</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Envíos</a>
+                    <a href="#">Devoluciones</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 Shark Soap. Hecho con 💙 para familias felices</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Premium -->
+    <div id="modalCompra" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2>¡Realizar Pedido! 🛒</h2>
+            </div>
+            <div id="modalBody"></div>
+            <form id="formPedido">
+                <div class="form-group">
+                    <input type="text" placeholder="Nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Teléfono / WhatsApp" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Dirección de entrega" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <input type="number" min="1" value="1" placeholder="Cantidad">
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <span>Confirmar por WhatsApp</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
